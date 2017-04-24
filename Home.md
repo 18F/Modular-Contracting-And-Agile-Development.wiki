@@ -1,4 +1,4 @@
-This wiki is home to planning and roadmap documents for the [Modular Contracting website](https://modularcontracting.18f.gov/).
+This wiki is home to design and planning documentation for the [Modular Contracting website](https://modularcontracting.18f.gov/).
 
 This wiki is a work in progress. If you don't find what you need, please file [an issue](https://github.com/18F/Modular-Contracting-And-Agile-Development/issues).
 
