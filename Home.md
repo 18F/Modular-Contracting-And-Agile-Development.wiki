@@ -10,9 +10,10 @@ Our team works with several states on modular procurement, a model that breaks w
 * For editorial style, we follow the [18F Content Guide](https://pages.18f.gov/content-guide/).
 
 ### Up next
+- Content inventory 
 - Project hypotheses 
 - Research plans
-- Governance plan
+
 
 ### Recent work
 - We launched the first version of [Modular Contracting](https://modularcontracting.18f.gov/) in October 2016.
